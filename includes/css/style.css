@@ -1,0 +1,99 @@
+body{
+  background:#f5f7fb;
+  color:#222;
+  font-family:Arial, sans-serif;
+  transition:background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode if your JS adds body.dark-mode */
+body.dark-mode{
+  background:#1f2937 !important;
+  color:#f8f9fa !important;
+}
+
+/* Dark mode if bootstrap changes data-bs-theme */
+html[data-bs-theme="dark"] body{
+  background:#1f2937 !important;
+  color:#f8f9fa !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode p,
+body.dark-mode a,
+body.dark-mode li,
+html[data-bs-theme="dark"] body h1,
+html[data-bs-theme="dark"] body h2,
+html[data-bs-theme="dark"] body h3,
+html[data-bs-theme="dark"] body h4,
+html[data-bs-theme="dark"] body h5,
+html[data-bs-theme="dark"] body p,
+html[data-bs-theme="dark"] body a,
+html[data-bs-theme="dark"] body li{
+  color:#f8f9fa !important;
+}
+
+.animal-card{
+  border:1px solid #ddd;
+  border-radius:10px;
+  background:white;
+}
+
+body.dark-mode .animal-card,
+html[data-bs-theme="dark"] .animal-card{
+  background:#2b3545 !important;
+  border:1px solid #4b5563 !important;
+}
+
+.content-box{
+  background:white;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:30px;
+}
+
+body.dark-mode .content-box,
+html[data-bs-theme="dark"] .content-box{
+  background:#2b3545 !important;
+  border:1px solid #4b5563 !important;
+}
+
+.form-control{
+  background:white;
+  color:#222;
+}
+
+body.dark-mode .form-control,
+html[data-bs-theme="dark"] .form-control{
+  background:#374151 !important;
+  color:#fff !important;
+  border:1px solid #6b7280 !important;
+}
+
+body.dark-mode .form-control::placeholder,
+html[data-bs-theme="dark"] .form-control::placeholder{
+  color:#d1d5db !important;
+}
+
+.picture-size{
+  width:200px;
+  height:200px;
+  object-fit:cover;
+}
+
+.picture-size2{
+  width:100%;
+  max-width:240px;
+  height:160px;
+  object-fit:cover;
+}
+
+.home-circle{
+  width:200px;
+  height:200px;
+  object-fit:cover;
+  border-radius:50%;
+}
